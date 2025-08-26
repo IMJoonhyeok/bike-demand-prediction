@@ -62,12 +62,6 @@
 ```bash
 ├── README.md                     <- 프로젝트 요약 설명
 ├── ML_project.ipynb              <- 분석 통합 파일 (Jupyter Notebook)
-├── reports                       <- 보고서 및 시각화 결과
-│   ├── bike_demand_summary.pdf   <- 프로젝트 요약 보고서
-│   └── visuals                   <- 분석 이미지/그래프 저장
-│       ├── eda_plots.png
-│       ├── feature_importance.png
-│       └── model_performance.png
 ```
 
 ---
